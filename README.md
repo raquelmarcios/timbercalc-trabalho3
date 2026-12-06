@@ -16,6 +16,7 @@ Se quiser, salve a memória de cálculo em PDF.
 Tecnologias
 HTML, CSS e JavaScript puros, sem frameworks e sem dependências a instalar.
 Hospedagem estática gratuita com GitHub Pages.
+
 Autoria: Grupo 7
 Raquel Márcio da Silva
 Lívia Maria Hannah de Oliveira Ramos
